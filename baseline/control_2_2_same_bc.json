@@ -1,0 +1,33 @@
+{
+  "schema_version": "imex-ssp-v1",
+  "instance": "IMEX-SSP-2-2-K01",
+  "comment": "Exact rational s=2, p=2, K=1/10 control with c=ct, b=bt (At[0,0]=0; Heun explicit + trapezoidal-like implicit)",
+  "A": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0"
+    ]
+  ],
+  "b": [
+    "1/2",
+    "1/2"
+  ],
+  "At": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "bt": [
+    "1/2",
+    "1/2"
+  ]
+}
